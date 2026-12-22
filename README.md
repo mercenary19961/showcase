@@ -95,7 +95,7 @@ https://github.com/user-attachments/assets/75e43ce8-c5ad-4714-8ade-fe653a489ad0
 
 🔗 **Live:** [nuorsteel.com](https://nuorsteel.com) · 📅 2026
 
-<img src="images/nuor-steel/hero.webp" alt="Nuor Steel hero with the drone video and typing headline" width="100%" />
+<img src="images/nuor-steel/hero.webp" alt="Nuor Steel hero with the steel plant film and typing headline" width="100%" />
 
 <p>
   <img src="images/nuor-steel/inner.jpg" alt="Nuor Steel products page" width="74%" />
