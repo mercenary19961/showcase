@@ -104,7 +104,7 @@ https://github.com/user-attachments/assets/75e43ce8-c5ad-4714-8ade-fe653a489ad0
 
 🎬 **Walkthrough of the live site:** the homepage and its interactive Core Values section, the products page, the quality page, and the Arabic version.
 
-https://github.com/user-attachments/assets/b70fcde4-66e1-4b36-9c56-05ef52ed5915
+https://github.com/user-attachments/assets/ae2fd469-9be5-4cfa-b185-389424f361b9
 
 **Highlights**
 - Product pages for rebar and billets with downloadable specification sheets
