@@ -21,7 +21,7 @@ The source code for these projects is private, because it belongs to my clients.
 |---|---|---|
 | [Retab Stores](#retab-stores) | E-commerce store for premium Saudi dates | [retab.com.sa](https://retab.com.sa) |
 | [Sky Amman](#sky-amman) | Real estate development company website with CMS | [skyamman.com](https://www.skyamman.com) |
-| [Nuor Steel](#nuor-steel) | Corporate website for a Saudi steel manufacturer | [nuorsteel-website-production.up.railway.app](https://nuorsteel-website-production.up.railway.app) |
+| [Nuor Steel](#nuor-steel) | Corporate website for a Saudi steel manufacturer | [nuorsteel.com](https://nuorsteel.com) |
 | [HardRock](#hardrock) | Digital marketing agency website | Archived, [watch the walkthrough](#hardrock) |
 
 **Shared stack:** Laravel 12 · Inertia.js · React · TypeScript · Tailwind CSS · MySQL · deployed on Railway behind Cloudflare, with server-side rendering for SEO.
@@ -93,7 +93,7 @@ https://github.com/user-attachments/assets/75e43ce8-c5ad-4714-8ade-fe653a489ad0
 
 **Corporate website for a Saudi manufacturer of steel rebar and billets.**
 
-🔗 **Live:** [nuorsteel-website-production.up.railway.app](https://nuorsteel-website-production.up.railway.app) · 📅 2026
+🔗 **Live:** [nuorsteel.com](https://nuorsteel.com) · 📅 2026
 
 <img src="images/nuor-steel/hero.webp" alt="Nuor Steel hero with the drone video and typing headline" width="100%" />
 
